@@ -1,0 +1,65 @@
+# aamlk-alaina
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عاملك علينا</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { background-color: #f4f6f9; margin: 0; padding: 20px; direction: rtl; }
+    .header { text-align: center; background: #007bff; color: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; }
+    .card { background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .btn { background: #28a745; color: white; border: none; padding: 10px 15px; border-radius: 6px; width: 100%; font-size: 16px; cursor: pointer; }
+    .btn-wa { background: #25d366; margin-top: 5px; }
+    input, select { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #ccc; border-radius: 6px; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>عاملك علينا 🇸🇩</h1>
+    <p>دليلك الأول للحرفيين والخدمات في جميع ولايات السودان</p>
+  </div>
+
+  <div class="card">
+    <h3>البحث عن عامل / حرفي</h3>
+    <select id="state">
+      <option value="">اختر الولاية...</option>
+      <option value="khartoum">الخرطوم</option>
+      <option value="gezira">الجزيرة</option>
+      <option value="redsea">البحر الأحمر</option>
+    </select>
+    <select id="job">
+      <option value="">اختر المهنة...</option>
+      <option value="plumber">سباك</option>
+      <option value="electrician">كهربائي منازل</option>
+      <option value="mechanic">ميكانيكي</option>
+      <option value="ac">فني تكييف وتبريد</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <h3>قائمة العمال المتاحين</h3>
+    <div id="workers-list">
+      <div style="border-bottom: 1px solid #eee; padding-bottom: 10px; margin-bottom: 10px;">
+        <h4>أحمد محمد (سباك) - ✔️ موثق</h4>
+        <p>📍 الخرطوم | ⭐️ 4.9 (25 خدمة)</p>
+        <button class="btn" onclick="location.href='tel:0912345678'">📞 اتصال مباشر</button>
+        <button class="btn btn-wa" onclick="location.href='https://wa.me/249912345678'">💬 تواصل واتساب</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>تسجيل عامل جديد (اشتراك بنكك)</h3>
+    <p>تحويل مبلغ 10,000 ج.س إلى حساب بنكك: <b>2591569</b></p>
+    <input type="text" placeholder="الاسم الكامل">
+    <input type="tel" placeholder="رقم الهاتف">
+    <label>ارفق صورة إشعار بنكك:</label>
+    <input type="file" accept="image/*">
+    <button class="btn">إرسال للتفعيل</button>
+  </div>
+
+</body>
+</html>
