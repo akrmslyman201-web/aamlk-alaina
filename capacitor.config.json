@@ -1,0 +1,10 @@
+{
+  "appId": "com.aamlkalaina.app",
+  "appName": "عاملك علينا",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
