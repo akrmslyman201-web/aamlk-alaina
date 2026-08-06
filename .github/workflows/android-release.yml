@@ -25,6 +25,11 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
 
+      - name: Prepare Web Directory
+        run: |
+          mkdir -p www
+          cp index.html www/
+
       - name: Install Capacitor CLI
         run: npm install @capacitor/cli @capacitor/core @capacitor/android --legacy-peer-deps
 
